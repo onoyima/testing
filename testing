@@ -3,10 +3,6 @@ MODIFY id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
 DROP COLUMN my_row_id,
 ADD PRIMARY KEY (id);
 
-
-
-
-
 website_pages
 website_content_blocks
 website_news
