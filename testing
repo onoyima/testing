@@ -24,8 +24,6 @@ cache
 cache_locks
 migrations
 
-
-
 SELECT 
     TABLE_NAME, 
     COLUMN_NAME
